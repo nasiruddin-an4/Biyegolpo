@@ -7,13 +7,13 @@
 <meta name="claude:search" content="A Bangla digital wedding invitation told as an illustrated storybook. Guests open two carved red doors, hear a soft original tune, and scroll through cartoon scenes of the couple: a countdown, the two families, gaye holud and wedding event cards with map and calendar buttons, a love story, an RSVP letter and a closing boat scene. Cream paper with deep red and gold, in the style of a biyer card.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Atma:wght@500;700&family=Tiro+Bangla&family=Hind+Siliguri:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Da+2:wght@600;800&family=Tiro+Bangla&family=Hind+Siliguri:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light;--paper:#fceeda;--paper2:#fff7ea;--red:#7d1020;--red2:#a3182a;--gold:#c8962e;--gl:#f2d27e;--ink:#3b2326;--soft:#7a5a55;--hol:#e2a100}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;overflow-x:clip}
 body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.75 "Hind Siliguri",sans-serif;overflow-x:clip;text-align:center}
-h1,h2,h3{font-family:"Atma",cursive;font-weight:700;margin:0;line-height:1.15;color:var(--red)}
+h1,h2,h3{font-family:"Baloo Da 2",cursive;font-weight:800;margin:0;line-height:1.15;color:var(--red)}
 p{margin:0}
 .wrap{max-width:560px;margin:0 auto;padding:0 22px}
 .art{display:block;width:100%;height:auto;margin:0 auto;transform-origin:50% 100%}
@@ -50,6 +50,9 @@ sec,section{display:block;padding:64px 0;position:relative}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
 .sc-story .art{border-radius:22px;border:3px solid var(--paper2);box-shadow:0 14px 36px rgba(125,16,32,.22)}
 .sc-family{margin-bottom:-30px!important}
+.scene{margin-bottom:26px}
+.sc-countdown .art,.sc-holud .art,.sc-wedding .art,.sc-letter .art{-webkit-mask-image:linear-gradient(#000 86%,transparent);mask-image:linear-gradient(#000 86%,transparent)}
+h2{line-height:1.3}
 </style>
 </head>
 <body>
@@ -81,11 +84,11 @@ sec,section{display:block;padding:64px 0;position:relative}
 .door svg{width:min(82%,320px);height:auto;opacity:.45}
 .door::before{content:"";position:absolute;inset:14px;border:1px solid var(--gold);opacity:.6}
 #knock{position:absolute;left:50%;top:50%;translate:-50% -50%;width:156px;height:156px;border-radius:50%;border:3px solid var(--gl);background:radial-gradient(circle,#e8bd55,#a97a1c);color:#3a0508;font:inherit;cursor:pointer;display:grid;place-content:center;gap:2px;box-shadow:0 0 0 8px rgba(242,210,126,.25),0 12px 40px rgba(0,0,0,.5);animation:pulse 2.2s ease-in-out infinite;transition:opacity .4s}
-#knock b{font:700 34px/1 "Atma",cursive}
+#knock b{font:700 34px/1 "Baloo Da 2",cursive}
 #knock span{font-size:14px;font-weight:600}
 #knock:focus-visible{outline:3px solid #fff;outline-offset:6px}
 #gate.open #knock,#gate.open .gname{opacity:0}
-.gname{position:absolute;left:0;right:0;bottom:11vh;font:700 24px/1.4 "Atma",cursive;color:var(--gl);pointer-events:none;transition:opacity .4s;padding:0 20px}
+.gname{position:absolute;left:0;right:0;bottom:11vh;font:700 24px/1.4 "Baloo Da 2",cursive;color:var(--gl);pointer-events:none;transition:opacity .4s;padding:0 20px}
 .gname small{display:block;font:14px "Hind Siliguri",sans-serif;opacity:.8}
 @keyframes pulse{50%{box-shadow:0 0 0 18px rgba(242,210,126,.1),0 12px 40px rgba(0,0,0,.5)}}
 </style>
@@ -136,10 +139,10 @@ sec,section{display:block;padding:64px 0;position:relative}
 <style>
 .cd h2{font-size:40px;margin-top:8px}
 .cells{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:18px 0 16px}
-.cell b{display:block;font:700 44px/1.1 "Atma",cursive;color:var(--ink);border-bottom:1.5px solid var(--gold);padding-bottom:6px;font-variant-numeric:tabular-nums}
+.cell b{display:block;font:700 44px/1.1 "Baloo Da 2",cursive;color:var(--ink);border-bottom:1.5px solid var(--gold);padding-bottom:6px;font-variant-numeric:tabular-nums}
 .cell span{font-size:14px;color:var(--soft)}
 .cd .joke{font-size:17px;color:var(--soft)}
-.cd .done{font:700 30px "Atma",cursive;color:var(--red2);margin:18px 0}
+.cd .done{font:700 30px "Baloo Da 2",cursive;color:var(--red2);margin:18px 0}
 </style>
 <section class="cd">
   <svg class="thread" viewBox="0 0 400 220" aria-hidden="true"><path d="M-10,190 C60,190 150,205 200,172 C138,130 128,58 174,54 C192,52 200,68 200,84 C200,68 208,52 226,54 C272,58 262,130 200,172 C250,205 340,190 410,190"/></svg>
@@ -162,7 +165,7 @@ sec,section{display:block;padding:64px 0;position:relative}
 .fam .box::before{content:"";position:absolute;inset:8px;border:1px dashed var(--red);border-radius:16px;opacity:.5;pointer-events:none}
 .fam h2{font-size:30px}
 .fam .par{margin-top:20px;font-size:16px;color:var(--soft)}
-.fam .who{font:700 44px/1.2 "Atma",cursive;color:var(--red2)}
+.fam .who{font:700 44px/1.2 "Baloo Da 2",cursive;color:var(--red2)}
 .fam .msg{margin-top:22px;font-size:17px}
 .fam .art{width:min(100%,360px)}
 </style>
@@ -186,7 +189,7 @@ sec,section{display:block;padding:64px 0;position:relative}
 .ev h2{font-size:clamp(42px,11vw,56px)}
 .ev.hol h2,.ev.hol .when{color:#a86f00}
 .ev .tag{font-size:17px;margin:6px 0 12px}
-.ev .when{font:700 26px/1.35 "Atma",cursive;color:var(--red2)}
+.ev .when{font:700 26px/1.35 "Baloo Da 2",cursive;color:var(--red2)}
 .ev .where{margin-top:6px;font-size:17px}
 .btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:22px}
 .btns a{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border:1.5px solid currentColor;border-radius:10px;color:var(--red);text-decoration:none;font-weight:600;font-size:15px;background:transparent;transition:background .2s,color .2s}
@@ -230,7 +233,7 @@ sec,section{display:block;padding:64px 0;position:relative}
 .story{background:var(--paper)}
 .story h2{font-size:44px;margin:6px 0 14px}
 .story p{margin:0 auto 12px;max-width:30em}
-.story .last{font:700 24px/1.4 "Atma",cursive;color:var(--red2);margin-top:18px}
+.story .last{font:700 24px/1.4 "Baloo Da 2",cursive;color:var(--red2);margin-top:18px}
 </style>
 <section class="story">
   <svg class="thread" viewBox="0 0 400 220" aria-hidden="true"><path d="M-10,120 C60,120 92,60 142,60 C192,60 190,162 242,162 C292,162 302,80 262,70 C220,60 200,142 262,150 C322,158 360,110 410,110"/></svg>
@@ -249,18 +252,18 @@ sec,section{display:block;padding:64px 0;position:relative}
 .rs .sub{color:var(--soft);margin:6px 0 22px}
 form{position:relative;text-align:start;background:var(--paper2);border:1.5px solid var(--red);border-radius:22px;padding:28px 22px 24px;box-shadow:0 14px 40px rgba(125,16,32,.10)}
 form::before{content:"";position:absolute;inset:8px;border:1px dashed var(--red);border-radius:16px;opacity:.45;pointer-events:none}
-label,.lb{display:block;font:700 20px "Atma",cursive;color:var(--ink);margin-bottom:4px}
+label,.lb{display:block;font:700 20px "Baloo Da 2",cursive;color:var(--ink);margin-bottom:4px}
 input,textarea{width:100%;font:16px "Hind Siliguri",sans-serif;color:var(--ink);background:transparent;border:0;border-bottom:1.5px solid var(--soft);padding:8px 2px;margin-bottom:20px;border-radius:0}
 textarea{resize:vertical;min-height:70px}
 input:focus,textarea:focus{outline:none;border-bottom-color:var(--red)}
 .ch{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:20px}
-.ch button{min-height:52px;border:1.5px solid var(--red);border-radius:12px;background:transparent;color:var(--red);font:700 20px "Atma",cursive;cursor:pointer}
+.ch button{min-height:52px;border:1.5px solid var(--red);border-radius:12px;background:transparent;color:var(--red);font:700 20px "Baloo Da 2",cursive;cursor:pointer}
 .ch button[aria-pressed=true]{background:var(--red);color:var(--paper)}
 .ch button:focus-visible,.send:focus-visible,.cp:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
 .cnt{display:flex;align-items:center;gap:14px;margin-bottom:20px}
 .cnt button{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--red);background:transparent;color:var(--red);font-size:22px;cursor:pointer}
-.cnt output{font:700 28px "Atma",cursive;min-width:2ch;text-align:center}
-.send{width:100%;min-height:54px;border:0;border-radius:12px;background:var(--red);color:var(--paper);font:700 22px "Atma",cursive;cursor:pointer}
+.cnt output{font:700 28px "Baloo Da 2",cursive;min-width:2ch;text-align:center}
+.send{width:100%;min-height:54px;border:0;border-radius:12px;background:var(--red);color:var(--paper);font:700 22px "Baloo Da 2",cursive;cursor:pointer}
 .err{color:var(--red2);font-size:15px;min-height:1.5em;margin-top:8px;text-align:center}
 #thanks{display:none;text-align:center;padding:10px 0}
 #thanks.on{display:block;animation:pop .6s cubic-bezier(.2,1.4,.4,1)}
@@ -319,7 +322,7 @@ input:focus,textarea:focus{outline:none;border-bottom-color:var(--red)}
 .end .scene{width:min(100%,520px)}
 .end h2{font-size:clamp(48px,13vw,72px);margin-top:4px}
 .end .love{color:var(--soft);margin-top:4px}
-.end .cp2{font:700 36px "Atma",cursive;color:var(--red2)}
+.end .cp2{font:700 36px "Baloo Da 2",cursive;color:var(--red2)}
 .end .foot{margin-top:46px;padding-top:18px;border-top:1px solid rgba(125,16,32,.2);font-size:14px;color:var(--soft)}
 </style>
 <footer class="end">
@@ -392,7 +395,7 @@ const th=[...document.querySelectorAll('.thread path')].map(p=>{const L=p.getTot
 function drawThreads(){const vh=innerHeight;for(const t of th){const r=t.svg.getBoundingClientRect();let k=(vh*.92-r.top)/(r.height+vh*.35);k=Math.max(0,Math.min(1,k));t.p.style.strokeDashoffset=(t.L*(1-k)).toFixed(1)}}
 /* প্যারালাক্স */
 const arts=[...document.querySelectorAll('.art')];let pend=false;
-function para(){const vh=innerHeight;for(const a of arts){const r=a.getBoundingClientRect();if(r.bottom<0||r.top>vh)continue;const p=(r.top+r.height/2-vh/2)/vh;a.style.translate=`0 ${(p*-28).toFixed(1)}px`}}
+function para(){const vh=innerHeight;for(const a of arts){const r=a.getBoundingClientRect();if(r.bottom<0||r.top>vh)continue;const p=(r.top+r.height/2-vh/2)/vh;a.style.translate=`0 ${(p*-8).toFixed(1)}px`}}
 function frame(){pend=false;para();drawThreads()}
 if(!reduce){addEventListener('scroll',()=>{if(!pend){pend=true;requestAnimationFrame(frame)}},{passive:true});addEventListener('resize',frame);frame()}
 
