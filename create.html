@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>নিজের বিয়ের দাওয়াত বানান</title>
+<meta name="claude:search" content="A Bangla form for making your own digital wedding invitation from a ready template. You type the couple's names, parents, gaye holud and wedding date, time and venue, a short love story and a WhatsApp number, pick one of three background tunes, and get a shareable invitation link. Cream, deep red and gold biyer card styling.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Galada&family=Hind+Siliguri:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--paper:#fceeda;--card:#fff7ea;--red:#7d1020;--red2:#a3182a;--gold:#c8962e;--ink:#3b2326;--soft:#7a5a55}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 "Hind Siliguri",sans-serif;overflow-x:clip}
+header{background:radial-gradient(circle at 50% 0,#a51b2d,#7d1020 60%,#4a0711);color:#f2d27e;text-align:center;padding:34px 20px 30px}
+h1{font:400 clamp(34px,9vw,48px)/1.15 "Galada",cursive;margin:0}
+header p{margin:6px auto 0;max-width:30em;color:#f7e6bd;font-size:15px}
+main{max-width:640px;margin:0 auto;padding:22px 16px 60px}
+fieldset{border:1.5px solid rgba(125,16,32,.35);border-radius:18px;background:var(--card);padding:18px 16px 8px;margin:0 0 18px}
+legend{font:400 24px "Galada",cursive;color:var(--red);padding:0 8px}
+label{display:block;font-weight:600;font-size:14px;margin-bottom:4px}
+label small{font-weight:400;color:var(--soft)}
+input,textarea{width:100%;font:16px "Hind Siliguri",sans-serif;color:var(--ink);background:#fff;border:1.5px solid #d9c3a3;border-radius:10px;padding:10px 12px;margin-bottom:14px}
+textarea{min-height:96px;resize:vertical}
+input:focus,textarea:focus{outline:2px solid var(--gold);outline-offset:1px;border-color:var(--gold)}
+.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:0 12px}
+.tog{display:flex;align-items:center;gap:10px;margin-bottom:14px;font-weight:600}
+.tog input{width:22px;height:22px;margin:0;accent-color:var(--red)}
+.tunes{display:grid;gap:10px;margin-bottom:14px}
+.tune{display:flex;align-items:center;gap:12px;border:1.5px solid #d9c3a3;border-radius:12px;background:#fff;padding:10px 12px;cursor:pointer}
+.tune:has(input:checked){border-color:var(--red);box-shadow:0 0 0 2px rgba(125,16,32,.15)}
+.tune input{width:20px;height:20px;margin:0;accent-color:var(--red);flex:none}
+.tune span{flex:1}.tune span small{display:block;color:var(--soft);font-size:13px}
+.play{flex:none;width:44px;height:44px;border-radius:50%;border:1.5px solid var(--red);background:transparent;color:var(--red);font-size:16px;cursor:pointer}
+.play.on{background:var(--red);color:#fff}
+.go{width:100%;min-height:56px;border:0;border-radius:14px;background:var(--red);color:#fff7ea;font:400 24px "Galada",cursive;cursor:pointer}
+.go:focus-visible,.play:focus-visible,.btn:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.err{color:var(--red2);min-height:1.5em;margin:8px 0;text-align:center;font-weight:600}
+#out{display:none;border:2px solid var(--gold);border-radius:18px;background:#fff;padding:18px 16px;margin-top:8px;text-align:center}
+#out.on{display:block}
+#out h2{font:400 28px "Galada",cursive;color:var(--red);margin:0 0 8px}
+#link{font-size:13px;min-height:88px;word-break:break-all}
+.btns{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 18px;border-radius:12px;border:1.5px solid var(--red);background:transparent;color:var(--red);font:600 15px "Hind Siliguri",sans-serif;text-decoration:none;cursor:pointer}
+.btn.fill{background:var(--red);color:#fff}.btn.wa{background:#1f8f4e;border-color:#1f8f4e;color:#fff}
+.note{font-size:13px;color:var(--soft);margin:12px 0 0}
+details{margin:0 0 18px;font-size:14px}summary{cursor:pointer;font-weight:600;color:var(--red2)}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+  <h1>নিজের দাওয়াত বানান</h1>
+  <p>নিচের ঘরগুলো পূরণ করুন, গান বেছে নিন, তারপর লিংকটা সবাইকে পাঠিয়ে দিন।</p>
+</header>
+<main>
+<details>
+  <summary>আগের বানানো লিংক বদলাতে চান?</summary>
+  <label for="old" style="margin-top:10px">আগের লিংকটা এখানে পেস্ট করুন</label>
+  <input id="old" inputmode="url" placeholder="https://...#d=...">
+</details>
+<form id="f" novalidate>
+<fieldset>
+  <legend>বর ও কনে</legend>
+  <div class="row">
+    <div><label for="g">বরের নাম *</label><input id="g" placeholder="যেমন: মুরাদ" maxlength="30"></div>
+    <div><label for="b">কনের নাম *</label><input id="b" placeholder="যেমন: নাতাশা" maxlength="30"></div>
+  </div>
+  <label for="gp">বরের বাবা-মায়ের নাম <small>(না দিলে দেখাবে না)</small></label>
+  <input id="gp" placeholder="জনাব মোজ্জাম্মেল হোসেন ও রহিমা খাতুন" maxlength="90">
+  <label for="bp">কনের বাবা-মায়ের নাম</label>
+  <input id="bp" placeholder="জনাব খালেদ মোশাররফ ও বিলকিস বেগম" maxlength="90">
+  <label for="o">একদম ওপরের লাইন <small>(ফাঁকা রাখলে দেখাবে না)</small></label>
+  <input id="o" value="বিসমিল্লাহির রাহমানির রাহিম" maxlength="60">
+  <label for="m">আমন্ত্রণের কথা <small>(ফাঁকা রাখলে আগের লেখাটাই থাকবে)</small></label>
+  <textarea id="m" maxlength="300" placeholder="নতুন জীবনের এই শুরুতে আপনাকে পাশে চাই। সপরিবারে আমন্ত্রণ রইল।"></textarea>
+</fieldset>
+
+<fieldset>
+  <legend>বিয়ে</legend>
+  <div class="row">
+    <div><label for="wd">তারিখ *</label><input id="wd" type="date"></div>
+    <div><label for="wt">সময়</label><input id="wt" type="time"></div>
+  </div>
+  <label for="wv">জায়গা</label>
+  <input id="wv" placeholder="হলের নাম, এলাকা" maxlength="90">
+  <label for="wu">Google Maps লিংক <small>(না দিলে জায়গার নাম দিয়ে খোঁজা হবে)</small></label>
+  <input id="wu" inputmode="url" placeholder="https://maps.app.goo.gl/...">
+  <label for="wtag">মজার এক লাইন</label>
+  <input id="wtag" value="আপনি শুধু চলে আসুন, মিষ্টির দায়িত্ব আমাদের" maxlength="80">
+</fieldset>
+
+<fieldset>
+  <legend>গায়ে হলুদ</legend>
+  <label class="tog"><input type="checkbox" id="hon" checked> গায়ে হলুদের অংশ দেখাব</label>
+  <div id="hbox">
+    <div class="row">
+      <div><label for="hd">তারিখ</label><input id="hd" type="date"></div>
+      <div><label for="ht">সময়</label><input id="ht" type="time"></div>
+    </div>
+    <label for="hv">জায়গা</label>
+    <input id="hv" placeholder="বাড়ির ঠিকানা বা হলের নাম" maxlength="90">
+    <label for="hu">Google Maps লিংক</label>
+    <input id="hu" inputmode="url" placeholder="https://maps.app.goo.gl/...">
+    <label for="htag">মজার এক লাইন</label>
+    <input id="htag" value="হলুদের ভয় থাকলে সাদা জামা পরে আসবেন না 😄" maxlength="80">
+  </div>
+</fieldset>
+
+<fieldset>
+  <legend>আমাদের গল্প</legend>
+  <label for="s">কীভাবে দেখা হলো <small>(ফাঁকা রাখলে এই অংশ দেখাবে না)</small></label>
+  <textarea id="s" maxlength="500" placeholder="প্রথম দেখা কোথায়, কীভাবে... প্রতিটা অনুচ্ছেদ নতুন লাইনে লিখুন।"></textarea>
+  <label for="sl">শেষের বড় লাইন</label>
+  <input id="sl" placeholder="বৃষ্টি থেমেছিল, গল্পটা থামেনি।" maxlength="70">
+</fieldset>
+
+<fieldset>
+  <legend>গান</legend>
+  <div class="tunes" role="radiogroup" aria-label="গান বেছে নিন">
+    <label class="tune"><input type="radio" name="mu" value="a" checked><span>বাঁশি<small>নরম, ধীর লয়ের সুর</small></span><button class="play" type="button" data-src="music.mp3" aria-label="বাঁশির সুর শুনুন">▶</button></label>
+    <label class="tune"><input type="radio" name="mu" value="b"><span>সানাই<small>উৎসবের মেজাজ, একটু দ্রুত</small></span><button class="play" type="button" data-src="music-2.mp3" aria-label="সানাইয়ের সুর শুনুন">▶</button></label>
+    <label class="tune"><input type="radio" name="mu" value="c"><span>সন্তুর<small>শান্ত, মিষ্টি তারের সুর</small></span><button class="play" type="button" data-src="music-3.mp3" aria-label="সন্তুরের সুর শুনুন">▶</button></label>
+    <label class="tune"><input type="radio" name="mu" value="url"><span>নিজের গান<small>MP3 ফাইলের সরাসরি লিংক দিন</small></span></label>
+    <label class="tune"><input type="radio" name="mu" value="none"><span>গান ছাড়া</span></label>
+  </div>
+  <div id="ubox" hidden>
+    <label for="murl">MP3 লিংক <small>(https:// দিয়ে শুরু, সরাসরি ফাইলের লিংক)</small></label>
+    <input id="murl" inputmode="url" placeholder="https://example.com/song.mp3">
+  </div>
+</fieldset>
+
+<fieldset>
+  <legend>অতিথির উত্তর</legend>
+  <label for="wa">আপনার WhatsApp নম্বর <small>(অতিথিদের "আসছি" উত্তর এখানে আসবে)</small></label>
+  <input id="wa" inputmode="tel" placeholder="01XXXXXXXXX" maxlength="16">
+  <label for="ft">একদম নিচের লাইন <small>(ফাঁকা রাখলে "বর ও কনের পরিবার")</small></label>
+  <input id="ft" placeholder="হোসেন ও মোশাররফ পরিবার" maxlength="70">
+</fieldset>
+
+<button class="go" type="submit">দাওয়াতের লিংক বানান ✨</button>
+<p class="err" id="er" aria-live="polite"></p>
+</form>
+
+<section id="out" aria-live="polite">
+  <h2>আপনার দাওয়াত তৈরি!</h2>
+  <textarea id="link" readonly aria-label="দাওয়াতের লিংক"></textarea>
+  <div class="btns">
+    <a class="btn fill" id="open" target="_blank" rel="noopener">খুলে দেখুন</a>
+    <button class="btn" id="copy" type="button">লিংক কপি করুন</button>
+    <a class="btn wa" id="share" target="_blank" rel="noopener">WhatsApp-এ পাঠান</a>
+  </div>
+  <p class="note">লিংকটা যত্ন করে রেখে দিন। কোনো তথ্য বদলাতে হলে ফর্ম ঠিক করে আবার লিংক বানান, তখন নতুন লিংকটা পাঠাতে হবে।</p>
+</section>
+</main>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const F=['g','b','gp','bp','o','m','wd','wt','wv','wu','wtag','hd','ht','hv','hu','htag','s','sl','wa','ft','murl'];
+const enc=o=>{const u=new TextEncoder().encode(JSON.stringify(o));let b='';u.forEach(c=>b+=String.fromCharCode(c));return btoa(b).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'')};
+const dec=h=>{const m=String(h).match(/[#&]d=([A-Za-z0-9_-]+)/);if(!m)return null;const b=atob(m[1].replace(/-/g,'+').replace(/_/g,'/'));return JSON.parse(new TextDecoder().decode(Uint8Array.from(b,c=>c.charCodeAt(0))))};
+const v=id=>$(id).value.trim();
+const mu=()=>document.querySelector('input[name=mu]:checked').value;
+
+function collect(){
+  const o={g:v('g'),b:v('b'),o:v('o'),w:{d:v('wd'),tag:v('wtag')}};
+  if(v('gp'))o.gp=v('gp');if(v('bp'))o.bp=v('bp');if(v('m'))o.m=v('m');
+  if(v('wt'))o.w.t=v('wt');if(v('wv'))o.w.v=v('wv');if(v('wu'))o.w.u=v('wu');
+  if($('hon').checked&&v('hd')){o.h={d:v('hd'),tag:v('htag')};if(v('ht'))o.h.t=v('ht');if(v('hv'))o.h.v=v('hv');if(v('hu'))o.h.u=v('hu')}
+  if(v('s')){o.s=v('s');if(v('sl'))o.sl=v('sl')}
+  if(v('wa'))o.wa=v('wa');if(v('ft'))o.ft=v('ft');
+  const m=mu();o.mu=m==='url'?v('murl'):m;
+  return o;
+}
+function fill(o){
+  const set=(id,x)=>{if(x!=null)$(id).value=x};
+  set('g',o.g);set('b',o.b);set('gp',o.gp);set('bp',o.bp);set('o',o.o);set('m',o.m);
+  if(o.w){set('wd',o.w.d);set('wt',o.w.t);set('wv',o.w.v);set('wu',o.w.u);set('wtag',o.w.tag)}
+  $('hon').checked=!!o.h;if(o.h){set('hd',o.h.d);set('ht',o.h.t);set('hv',o.h.v);set('hu',o.h.u);set('htag',o.h.tag)}
+  set('s',o.s);set('sl',o.sl);set('wa',o.wa);set('ft',o.ft);
+  const m=o.mu||'a',known=['a','b','c','none'].includes(m);
+  document.querySelector(`input[name=mu][value=${known?m:'url'}]`).checked=true;if(!known)$('murl').value=m;
+  sync();
+}
+function sync(){$('hbox').hidden=!$('hon').checked;$('ubox').hidden=mu()!=='url'}
+$('hon').addEventListener('change',sync);
+document.querySelectorAll('input[name=mu]').forEach(r=>r.addEventListener('change',sync));
+
+/* সুর শোনা */
+const au=new Audio();let cur=null;
+const stop=()=>{au.pause();if(cur){cur.classList.remove('on');cur.textContent='▶';cur=null}};
+document.querySelectorAll('.play').forEach(b=>b.addEventListener('click',e=>{
+  e.preventDefault();
+  if(cur===b){stop();return}
+  stop();au.src=b.dataset.src;au.currentTime=0;
+  const p=au.play();cur=b;b.classList.add('on');b.textContent='■';
+  if(p&&p.catch)p.catch(stop);
+  b.closest('.tune').querySelector('input').checked=true;sync();
+}));
+au.addEventListener('ended',stop);
+
+/* খসড়া মনে রাখা */
+const KEY='biyegolpo-draft';
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(collect()))}catch(e){}};
+try{const d=JSON.parse(localStorage.getItem(KEY)||'null');if(d)fill(d)}catch(e){}
+try{const h=dec(location.hash);if(h)fill(h)}catch(e){}
+$('f').addEventListener('input',save);
+$('old').addEventListener('input',()=>{try{const o=dec($('old').value);if(o){fill(o);save();$('er').textContent='আগের তথ্য বসানো হয়েছে, এখন বদলে নিন।'}}catch(e){}});
+
+$('f').addEventListener('submit',e=>{
+  e.preventDefault();stop();
+  const er=$('er');er.textContent='';
+  if(!v('g')){er.textContent='বরের নাম লিখুন';$('g').focus();return}
+  if(!v('b')){er.textContent='কনের নাম লিখুন';$('b').focus();return}
+  if(!v('wd')){er.textContent='বিয়ের তারিখ দিন';$('wd').focus();return}
+  for(const id of ['wu','hu'])if(v(id)&&!/^https:\/\//.test(v(id))){er.textContent='ম্যাপের লিংক https:// দিয়ে শুরু হতে হবে';$(id).focus();return}
+  if(mu()==='url'&&!/^https:\/\/\S+$/.test(v('murl'))){er.textContent='গানের লিংক https:// দিয়ে শুরু হতে হবে';$('murl').focus();return}
+  if($('hon').checked&&!v('hd')){er.textContent='গায়ে হলুদের তারিখ দিন, অথবা টিক চিহ্নটা তুলে দিন';$('hd').focus();return}
+  const o=collect();
+  const url=new URL('index.html',location.href);url.search='';url.hash='d='+enc(o);
+  const link=/^https?:/.test(url.protocol)?url.href.replace(/index\.html(?=#)/,''):url.href;
+  $('link').value=link;$('open').href=link;
+  $('share').href='https://wa.me/?text='+encodeURIComponent(`${o.g} ও ${o.b}-এর বিয়ের দাওয়াত 💌\n${link}`);
+  $('copy').textContent='লিংক কপি করুন';
+  $('out').classList.add('on');$('out').scrollIntoView({behavior:'smooth',block:'center'});
+  save();
+});
+$('copy').addEventListener('click',async()=>{
+  try{await navigator.clipboard.writeText($('link').value);$('copy').textContent='কপি হয়েছে ✓'}
+  catch(e){$('link').select();$('copy').textContent='লেখাটা বেছে নিয়ে কপি করুন'}
+});
+sync();
+}
+</script>
+</body>
+</html>
